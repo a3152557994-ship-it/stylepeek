@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "StylePeek: CSS, Font, Color & SVG Inspector",
+  "short_name": "StylePeek",
+  "version": "1.0.0",
+  "description": "100% offline CSS, font, color palette & Shadow DOM inspector. Export Tailwind CSS tokens, Figma JSON & bulk SVGs in 1 click.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "StylePeek Inspector",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ]
+}

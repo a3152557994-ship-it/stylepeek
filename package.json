@@ -1,0 +1,36 @@
+{
+  "name": "stylepeek",
+  "version": "1.0.0",
+  "description": "100% offline MV3 CSS, Font, Color, Shadow DOM & Bulk SVG ZIP Inspector with Tailwind/Figma Design Token export and Ed25519 license verification.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "exports": {
+    "./exporters": "./src/exporters.mjs",
+    "./license": "./src/license.mjs"
+  },
+  "scripts": {
+    "build": "node scripts/build-extension.mjs",
+    "test": "node scripts/build-extension.mjs && node --test tests/stylepeek.test.mjs",
+    "lint": "web-ext lint --source-dir extension"
+  },
+  "keywords": [
+    "css-inspector",
+    "svg-exporter",
+    "tailwind-tokens",
+    "figma-tokens",
+    "chrome-extension",
+    "edge-extension",
+    "manifest-v3",
+    "shadow-dom",
+    "wcag-contrast"
+  ],
+  "author": "Yang He (a3152557994-ship-it)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/a3152557994-ship-it/stylepeek.git"
+  },
+  "homepage": "https://a3152557994-ship-it.github.io/stylepeek/"
+}

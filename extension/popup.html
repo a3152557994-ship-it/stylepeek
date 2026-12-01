@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>StylePeek</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="hdr">
+    <div class="brand">
+      <img src="icons/icon48.png" alt="StylePeek" width="24" height="24" />
+      <div>
+        <div class="title">StylePeek <span id="proBadge" class="badge free">FREE</span></div>
+        <div id="pageMeta" class="sub">Scanning active tab...</div>
+      </div>
+    </div>
+    <button id="inspectBtn" class="btn-primary">Inspect DOM</button>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-tab="inspect">Inspector</button>
+    <button class="tab" data-tab="palette">Palette &amp; Fonts</button>
+    <button class="tab" data-tab="svgs">SVGs &amp; Pro</button>
+  </nav>
+
+  <main>
+    <section id="tab-inspect" class="panel active">
+      <div class="card">
+        <div class="card-h">
+          <span>Interactive Shadow-DOM HUD</span>
+          <span id="shadowCount" class="pill">0 shadow roots</span>
+        </div>
+        <p class="muted">Click <strong>Inspect DOM</strong>, hover any element on the page (even inside Web Components / Shadow DOM), and click to copy CSS + WCAG contrast.</p>
+        <div id="lastInspected" class="codebox">No element clicked yet — click Inspect DOM above to pick an element.</div>
+        <div class="actions">
+          <button id="copyLastCss" class="btn-ghost">Copy Last CSS</button>
+          <button id="stopInspect" class="btn-ghost">Stop HUD</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-palette" class="panel">
+      <div class="card">
+        <div class="card-h">
+          <span>Extracted Colors (<span id="colorCount">0</span>)</span>
+          <div class="mini-actions">
+            <button id="copyCssVars" class="btn-chip">:root CSS</button>
+            <button id="copyTailwind" class="btn-chip pro-lock">Tailwind 🔒</button>
+            <button id="copyFigma" class="btn-chip pro-lock">Figma JSON 🔒</button>
+          </div>
+        </div>
+        <div id="swatchGrid" class="swatches"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-h">
+          <span>Font Stacks (<span id="fontCount">0</span>)</span>
+        </div>
+        <div id="fontList" class="fonts"></div>
+      </div>
+    </section>
+
+    <section id="tab-svgs" class="panel">
+      <div class="card">
+        <div class="card-h">
+          <span>Detected Inline SVGs (<span id="svgCount">0</span>)</span>
+          <button id="downloadZipBtn" class="btn-primary pro-lock">Download All .ZIP 🔒</button>
+        </div>
+        <div id="svgList" class="svg-grid"></div>
+      </div>
+
+      <div class="card pro-card" id="proPanel">
+        <div class="card-h">
+          <span>StylePeek Pro — One-Time Buyout</span>
+          <span class="price-tag">$9.99 Once</span>
+        </div>
+        <p class="muted">Replaces $4.99/mo subscriptions. 100% local Chrome/Edge processing — unlocks unlimited colors, 1-click Tailwind Config, Figma Design Tokens JSON &amp; Bulk SVG .ZIP.</p>
+        <a id="buyCreemLink" href="#" target="_blank" rel="noopener" class="btn-buy">Get Lifetime License Key ($9.99) →</a>
+        <div class="key-row">
+          <input id="licenseInput" type="text" placeholder="Paste offline OPC1. license key..." />
+          <button id="activateBtn" class="btn-chip">Activate</button>
+        </div>
+        <div id="licenseMsg" class="sub"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="toast" class="toast">Ready · 100% Offline</footer>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

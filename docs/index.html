@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>StylePeek — Offline CSS, Font, Color &amp; Bulk SVG Inspector (One-Time Buyout)</title>
+  <meta name="description" content="100% offline Chrome & Edge MV3 CSS, font, color palette & Shadow DOM inspector. Export Tailwind CSS tokens, Figma Design Tokens JSON & bulk SVGs as ZIP for a one-time $9.99 launch buyout." />
+  <link rel="icon" href="./icon.png" />
+  <link rel="canonical" href="https://a3152557994-ship-it.github.io/stylepeek/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "StylePeek — Offline CSS, Font & SVG Inspector",
+    "operatingSystem": "Chrome, Microsoft Edge (Manifest V3)",
+    "applicationCategory": "DeveloperApplication",
+    "offers": {
+      "@type": "Offer",
+      "price": "9.99",
+      "priceCurrency": "USD"
+    },
+    "url": "https://a3152557994-ship-it.github.io/stylepeek/"
+  }
+  </script>
+  <style>
+    :root { --bg:#090d1a; --card:#111827; --border:#1f2937; --text:#f8fafc; --muted:#94a3b8; --accent:#6366f1; --green:#10b981; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--text); font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; padding:24px 16px 64px; }
+    .wrap { max-width:960px; margin:0 auto; }
+    .nav { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; padding-bottom:24px; border-bottom:1px solid var(--border); }
+    .brand { display:flex; align-items:center; gap:10px; font-weight:800; font-size:20px; text-decoration:none; color:var(--text); }
+    .links { display:flex; gap:16px; flex-wrap:wrap; font-size:14px; }
+    .links a { color:var(--muted); text-decoration:none; }
+    .links a:hover { color:var(--text); }
+    .hero { padding:44px 0 32px; }
+    .pill { display:inline-block; background:rgba(99,102,241,0.18); color:#a5b4fc; border:1px solid rgba(99,102,241,0.4); padding:5px 12px; border-radius:999px; font-size:13px; font-weight:700; margin-bottom:14px; }
+    h1 { font-size:clamp(30px,5vw,46px); line-height:1.15; margin-bottom:14px; }
+    .sub { color:var(--muted); font-size:18px; max-width:740px; margin-bottom:24px; }
+    .ctas { display:flex; gap:12px; flex-wrap:wrap; align-items:center; }
+    .btn-main { background:var(--green); color:#052e16; font-weight:800; text-decoration:none; padding:13px 22px; border-radius:10px; font-size:16px; }
+    .btn-sec { background:#1e293b; color:var(--text); border:1px solid #334155; text-decoration:none; padding:12px 18px; border-radius:10px; font-weight:600; font-size:15px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; margin-top:28px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px; }
+    .card h2 { font-size:18px; margin-bottom:8px; }
+    .card p { color:var(--muted); font-size:14.5px; }
+    .demo { margin-top:32px; background:var(--card); border:1px solid #312e81; border-radius:16px; padding:22px; }
+    pre { margin-top:12px; background:#020617; border:1px solid #1e293b; border-radius:10px; padding:14px; overflow-x:auto; font:13px/1.5 ui-monospace,monospace; color:#cbd5e1; }
+    .foot { margin-top:44px; padding-top:20px; border-top:1px solid var(--border); color:var(--muted); font-size:13.5px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+    .foot a { color:#a5b4fc; text-decoration:none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <a class="brand" href="./index.html"><img src="./icon.png" width="32" height="32" alt="StylePeek Icon" /><span>StylePeek</span></a>
+      <div class="links">
+        <a href="./vs-css-peeper.html">StylePeek vs CSS Peeper</a>
+        <a href="./privacy.html">Privacy (Zero Network)</a>
+        <a href="https://github.com/a3152557994-ship-it/stylepeek" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <span class="pill">Chrome &amp; Edge Manifest V3 · 100% Offline · No Subscriptions</span>
+      <h1>Inspect CSS, Shadow DOM &amp; SVGs Without Monthly Rent</h1>
+      <p class="sub">Built for front-end engineers &amp; UI designers tired of broken asset downloads and $30–$60/yr inspector subscriptions. Point at any element (even inside Web Components), check WCAG contrast, export Tailwind CSS / Figma Design Tokens JSON, or download every SVG as a clean ZIP.</p>
+      <div class="ctas">
+        <a class="btn-main" href="https://creem.io/stores/replyradar" target="_blank" rel="noopener">Unlock StylePeek Pro — $9.99 Launch Lifetime →</a>
+        <a class="btn-sec" href="./vs-css-peeper.html">Compare vs CSS Peeper (2.6★) →</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Pierces Shadow DOM</h2>
+        <p>Uses <code>composedPath()</code> and recursive <code>shadowRoot</code> traversal so modern React, Lit, and custom web components never hide fonts or CSS variables.</p>
+      </div>
+      <div class="card">
+        <h2>Tailwind &amp; Figma JSON</h2>
+        <p>Generates both <code>tailwind.config.js</code> + Tailwind v4 <code>@theme</code> blocks and W3C Design Tokens JSON in 1 click.</p>
+      </div>
+      <div class="card">
+        <h2>1-Click Bulk SVG .ZIP</h2>
+        <p>Extracts inline SVGs with clean <code>xmlns</code> &amp; <code>viewBox</code> attributes into an instant offline ZIP archive — zero server uploads.</p>
+      </div>
+    </section>
+
+    <section class="demo">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+        <div>
+          <strong>Live Browser Exporter Preview</strong>
+          <p style="color:var(--muted);font-size:14px;">Powered directly by StylePeek's shared <code>exporters.mjs</code> engine.</p>
+        </div>
+        <button id="demoCopy" style="background:#4f46e5;color:#fff;border:0;padding:8px 14px;border-radius:8px;font-weight:700;cursor:pointer;">Copy Sample Tailwind Config</button>
+      </div>
+      <pre id="demoOut">Loading live exporter...</pre>
+    </section>
+
+    <footer class="foot">
+      <span>© 2026 Yang He · Zero-Telemetry Local Developer Tools</span>
+      <div>
+        <a href="./vs-css-peeper.html">vs CSS Peeper</a> ·
+        <a href="./privacy.html">Privacy Policy</a> ·
+        <a href="https://a3152557994-ship-it.github.io/purescan/vs-yuka.html">PureScan (iOS)</a> ·
+        <a href="https://a3152557994-ship-it.github.io/waitcam/vs-dazzcam-dispo.html">WaitCam (iOS)</a>
+      </div>
+    </footer>
+  </div>
+
+  <script type="module">
+    import { generateTailwindConfig } from "./vendor/exporters.mjs";
+    const sample = generateTailwindConfig(
+      [{ hex: "#4F46E5", count: 18 }, { hex: "#10B981", count: 9 }, { hex: "#090D1A", count: 24 }],
+      [{ family: "Inter, system-ui, sans-serif" }, { family: "JetBrains Mono, monospace" }]
+    );
+    document.getElementById("demoOut").textContent = sample;
+    document.getElementById("demoCopy").addEventListener("click", () => {
+      navigator.clipboard?.writeText(sample);
+      document.getElementById("demoCopy").textContent = "Copied!";
+    });
+  </script>
+</body>
+</html>

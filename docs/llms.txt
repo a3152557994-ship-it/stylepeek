@@ -1,0 +1,6 @@
+# StylePeek
+> 100% offline Chrome & Edge MV3 CSS, font, color palette, Shadow DOM & Bulk SVG ZIP inspector — $9.99 one-time launch buyout alternative to recurring CSS inspector subscriptions.
+
+- Home: https://a3152557994-ship-it.github.io/stylepeek/
+- vs CSS Peeper: https://a3152557994-ship-it.github.io/stylepeek/vs-css-peeper.html
+- Privacy: https://a3152557994-ship-it.github.io/stylepeek/privacy.html
