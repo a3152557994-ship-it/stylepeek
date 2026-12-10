@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>StylePeek — Offline CSS, Font, Color &amp; Bulk SVG Inspector (One-Time Buyout)</title>
-  <meta name="description" content="100% offline Chrome & Edge MV3 CSS, font, color palette & Shadow DOM inspector. Export Tailwind CSS tokens, Figma Design Tokens JSON & bulk SVGs as ZIP for a one-time $9.99 launch buyout." />
+  <meta name="description" content="100% offline Chrome &amp; Edge MV3 CSS, font, color palette &amp; Shadow DOM inspector. Export Tailwind CSS tokens, Figma Design Tokens JSON &amp; bulk SVGs as ZIP for a $9.99 launch buyout (33% OFF)." />
   <link rel="icon" href="./icon.png" />
   <link rel="canonical" href="https://a3152557994-ship-it.github.io/stylepeek/" />
   <script type="application/ld+json">
@@ -14,59 +14,107 @@
     "name": "StylePeek — Offline CSS, Font & SVG Inspector",
     "operatingSystem": "Chrome, Microsoft Edge (Manifest V3)",
     "applicationCategory": "DeveloperApplication",
-    "offers": {
-      "@type": "Offer",
-      "price": "9.99",
-      "priceCurrency": "USD"
-    },
-    "url": "https://a3152557994-ship-it.github.io/stylepeek/"
+    "url": "https://a3152557994-ship-it.github.io/stylepeek/",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "3-Day Sprint Trial (Auto-renews $9.99/mo)",
+        "price": "2.99",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://www.creem.io/payment/prod_37NJ35WK94qeaMWXPrK9iA"
+      },
+      {
+        "@type": "Offer",
+        "name": "StylePeek Pro Launch Lifetime Buyout (33% OFF)",
+        "price": "9.99",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://www.creem.io/payment/prod_endoEZgiSIJtztuKG5ObL"
+      },
+      {
+        "@type": "Offer",
+        "name": "OPC Studio Agency All-Access + White-Label Pass",
+        "price": "129.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://www.creem.io/payment/prod_7PbchAp3KNiMot36xzTu37"
+      }
+    ]
   }
   </script>
   <style>
-    :root { --bg:#090d1a; --card:#111827; --border:#1f2937; --text:#f8fafc; --muted:#94a3b8; --accent:#6366f1; --green:#10b981; }
+    :root { --bg:#090d1a; --card:#111827; --border:#1f2937; --text:#f8fafc; --muted:#94a3b8; --accent:#6366f1; --green:#10b981; --amber:#f59e0b; }
     * { box-sizing:border-box; margin:0; padding:0; }
-    body { background:var(--bg); color:var(--text); font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; padding:24px 16px 64px; }
-    .wrap { max-width:960px; margin:0 auto; }
+    body { background:var(--bg); color:var(--text); font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; padding:0 0 64px; }
+    .top-strip { background:linear-gradient(90deg,#0f172a,#064e3b); border-bottom:1px solid rgba(16,185,129,0.4); padding:9px 16px; text-align:center; font-size:13.5px; color:#ecfdf5; }
+    .claim-banner { display:none; background:#064e3b; border-bottom:2px solid #34d399; padding:12px 16px; text-align:center; font-size:14px; color:#ecfdf5; }
+    .wrap { max-width:980px; margin:0 auto; padding:24px 16px 0; }
     .nav { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; padding-bottom:24px; border-bottom:1px solid var(--border); }
     .brand { display:flex; align-items:center; gap:10px; font-weight:800; font-size:20px; text-decoration:none; color:var(--text); }
-    .links { display:flex; gap:16px; flex-wrap:wrap; font-size:14px; }
+    .links { display:flex; gap:16px; flex-wrap:wrap; font-size:14px; align-items:center; }
     .links a { color:var(--muted); text-decoration:none; }
     .links a:hover { color:var(--text); }
-    .hero { padding:44px 0 32px; }
+    .hero { padding:40px 0 28px; }
     .pill { display:inline-block; background:rgba(99,102,241,0.18); color:#a5b4fc; border:1px solid rgba(99,102,241,0.4); padding:5px 12px; border-radius:999px; font-size:13px; font-weight:700; margin-bottom:14px; }
     h1 { font-size:clamp(30px,5vw,46px); line-height:1.15; margin-bottom:14px; }
-    .sub { color:var(--muted); font-size:18px; max-width:740px; margin-bottom:24px; }
+    .sub { color:var(--muted); font-size:18px; max-width:760px; margin-bottom:24px; }
     .ctas { display:flex; gap:12px; flex-wrap:wrap; align-items:center; }
-    .btn-main { background:var(--green); color:#052e16; font-weight:800; text-decoration:none; padding:13px 22px; border-radius:10px; font-size:16px; }
-    .btn-sec { background:#1e293b; color:var(--text); border:1px solid #334155; text-decoration:none; padding:12px 18px; border-radius:10px; font-weight:600; font-size:15px; }
+    .btn-main { background:var(--green); color:#052e16; font-weight:800; text-decoration:none; padding:13px 22px; border-radius:10px; font-size:16px; border:0; cursor:pointer; display:inline-block; text-align:center; }
+    .btn-sec { background:#1e293b; color:var(--text); border:1px solid #334155; text-decoration:none; padding:12px 18px; border-radius:10px; font-weight:600; font-size:15px; cursor:pointer; display:inline-block; text-align:center; }
     .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; margin-top:28px; }
     .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px; }
     .card h2 { font-size:18px; margin-bottom:8px; }
     .card p { color:var(--muted); font-size:14.5px; }
     .demo { margin-top:32px; background:var(--card); border:1px solid #312e81; border-radius:16px; padding:22px; }
     pre { margin-top:12px; background:#020617; border:1px solid #1e293b; border-radius:10px; padding:14px; overflow-x:auto; font:13px/1.5 ui-monospace,monospace; color:#cbd5e1; }
+    .pricing-sec { margin-top:42px; }
+    .pricing-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(275px,1fr)); gap:18px; margin-top:18px; }
+    .p-card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px; display:flex; flex-direction:column; justify-content:space-between; }
+    .p-card.feat { border:2px solid var(--green); box-shadow:0 0 28px rgba(16,185,129,0.16); }
+    .p-price { font-size:32px; font-weight:800; margin:6px 0 4px; }
+    .strike { text-decoration:line-through; color:#64748b; font-size:17px; margin-right:6px; font-weight:500; }
+    .micro { color:#34d399; font-size:13px; font-weight:700; margin-bottom:10px; }
+    .p-list { list-style:none; margin:10px 0 18px; font-size:14px; color:#cbd5e1; }
+    .p-list li { margin-bottom:7px; }
+    .claim-box { margin-top:24px; background:#0f172a; border:1px solid #334155; border-radius:12px; padding:16px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; }
+    .claim-box input { background:#020617; border:1px solid #334155; color:var(--text); padding:9px 12px; border-radius:8px; font-size:14px; min-width:240px; flex:1; }
+    .modal-bg { position:fixed; inset:0; background:rgba(3,7,18,0.8); display:none; align-items:center; justify-content:center; z-index:90; padding:16px; }
+    .modal-bg.open { display:flex; }
+    .modal-card { max-width:460px; width:100%; background:var(--card); border:2px solid var(--amber); border-radius:16px; padding:24px; }
     .foot { margin-top:44px; padding-top:20px; border-top:1px solid var(--border); color:var(--muted); font-size:13.5px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
     .foot a { color:#a5b4fc; text-decoration:none; }
   </style>
 </head>
 <body>
+  <div id="creemClaimBanner" class="claim-banner">
+    ✅ <strong>Payment Verified! Your StylePeek Pro License Key:</strong>
+    <code id="claimedKeyDisplay" style="background:#022c22;padding:3px 8px;border-radius:6px;user-select:all;"></code>
+    <button type="button" onclick="copyClaimedKey()" style="background:#10b981;color:#052e16;border:0;padding:4px 10px;border-radius:6px;font-weight:700;margin-left:8px;cursor:pointer;">Copy Key</button>
+  </div>
+  <div class="top-strip">
+    🔥 <strong>Launch Batch (33% OFF):</strong> Own StylePeek Pro forever for <strong>$9.99 once</strong> (saves $80–$170 vs monthly CSS inspectors) &bull; <a href="#pricing" style="color:#fde68a;font-weight:700;">Lock Launch Buyout &rarr;</a>
+  </div>
+
   <div class="wrap">
     <nav class="nav">
       <a class="brand" href="./index.html"><img src="./icon.png" width="32" height="32" alt="StylePeek Icon" /><span>StylePeek</span></a>
       <div class="links">
+        <a href="#pricing">Pricing</a>
         <a href="./vs-css-peeper.html">StylePeek vs CSS Peeper</a>
         <a href="./privacy.html">Privacy (Zero Network)</a>
         <a href="https://github.com/a3152557994-ship-it/stylepeek" target="_blank" rel="noopener">GitHub</a>
+        <button type="button" onclick="openExitModal()" style="background:rgba(245,158,11,0.16);color:#fbbf24;border:1px solid rgba(245,158,11,0.4);padding:5px 10px;border-radius:8px;font-size:13px;font-weight:700;cursor:pointer;">Claim 25% OFF Coupon</button>
       </div>
     </nav>
 
     <section class="hero">
-      <span class="pill">Chrome &amp; Edge Manifest V3 · 100% Offline · No Subscriptions</span>
+      <span class="pill">Chrome &amp; Edge Manifest V3 &bull; 100% Offline &bull; No Forced Subscriptions</span>
       <h1>Inspect CSS, Shadow DOM &amp; SVGs Without Monthly Rent</h1>
-      <p class="sub">Built for front-end engineers &amp; UI designers tired of broken asset downloads and $30–$60/yr inspector subscriptions. Point at any element (even inside Web Components), check WCAG contrast, export Tailwind CSS / Figma Design Tokens JSON, or download every SVG as a clean ZIP.</p>
+      <p class="sub">Stop paying $30–$60/yr for broken asset downloads or extensions that miss Web Components. Point at any element (even inside Shadow DOM), check live WCAG AA/AAA contrast, export Tailwind CSS / Figma Design Tokens JSON, or download every SVG as a clean ZIP.</p>
       <div class="ctas">
-        <a class="btn-main" href="https://creem.io/stores/replyradar" target="_blank" rel="noopener">Unlock StylePeek Pro — $9.99 Launch Lifetime →</a>
-        <a class="btn-sec" href="./vs-css-peeper.html">Compare vs CSS Peeper (2.6★) →</a>
+        <a class="btn-main" href="https://www.creem.io/payment/prod_endoEZgiSIJtztuKG5ObL" target="_blank" rel="noopener">Unlock StylePeek Pro — $9.99 Launch Lifetime (33% OFF) &rarr;</a>
+        <a class="btn-sec" href="./vs-css-peeper.html">Compare vs CSS Peeper (2.6★) &rarr;</a>
       </div>
     </section>
 
@@ -96,15 +144,96 @@
       <pre id="demoOut">Loading live exporter...</pre>
     </section>
 
+    <section class="pricing-sec" id="pricing">
+      <h2 style="font-size:28px;margin-bottom:6px;">Transparent Pricing — Try for $2.99 or Own Forever for $9.99</h2>
+      <p style="color:var(--muted);font-size:15px;">Core DOM, typography, and WCAG contrast inspection is free forever. Upgrade once for instant MV3 ZIP bundle + offline Ed25519 <code>OPC1.</code> Pro key.</p>
+
+      <div class="pricing-grid">
+        <div class="p-card">
+          <div>
+            <span class="pill" style="margin-bottom:8px;">3-Day Sprint Trial</span>
+            <h3>Sprint Trial Pass</h3>
+            <div class="p-price">$2.99 <small style="font-size:14px;color:var(--muted);font-weight:500;">/ 3 days</small></div>
+            <div class="micro" style="color:#fbbf24;">Auto-renews at $9.99/mo after Day 3 &bull; Cancel anytime in 1 click</div>
+            <ul class="p-list">
+              <li>&#10003; 3 days full access to Tailwind, Figma JSON &amp; Bulk SVG ZIP</li>
+              <li>&#10003; Ideal for auditing a single design sprint</li>
+              <li>&#10003; Transparent renewal: cancel anytime before Day 3 ends</li>
+            </ul>
+          </div>
+          <a class="btn-sec" href="https://www.creem.io/payment/prod_37NJ35WK94qeaMWXPrK9iA" target="_blank" rel="noopener">Start $2.99 3-Day Trial &rarr;</a>
+        </div>
+
+        <div class="p-card feat">
+          <div>
+            <span class="pill" style="background:rgba(16,185,129,0.2);color:#6ee7b7;border-color:rgba(16,185,129,0.45);margin-bottom:8px;">MOST POPULAR &bull; 33% OFF</span>
+            <h3>StylePeek Pro Lifetime</h3>
+            <div class="p-price"><span class="strike">$14.99</span>$9.99 <small style="font-size:14px;color:var(--muted);font-weight:500;">once</small></div>
+            <div class="micro">Less than $0.03/day over 1 year &bull; Never auto-renews</div>
+            <ul class="p-list">
+              <li>&#10003; Instant MV3 Extension ZIP + permanent offline <code>OPC1.</code> key</li>
+              <li>&#10003; Unlimited palettes, Tailwind v3/v4 <code>@theme</code> &amp; Figma JSON</li>
+              <li>&#10003; 1-click Bulk SVG <code>.ZIP</code> export across Shadow DOM</li>
+              <li>&#10003; Pay once, own forever (saves $80–$170 vs $4.99/mo tools)</li>
+            </ul>
+          </div>
+          <a class="btn-main" href="https://www.creem.io/payment/prod_endoEZgiSIJtztuKG5ObL" target="_blank" rel="noopener">Buy Lifetime Pro — $9.99 (33% OFF) &rarr;</a>
+        </div>
+
+        <div class="p-card">
+          <div>
+            <span class="pill" style="margin-bottom:8px;">Agency &amp; Studio Pass &bull; Instant Save $170</span>
+            <h3>Agency All-Access Suite</h3>
+            <div class="p-price"><span class="strike">$299</span>$129 <small style="font-size:14px;color:var(--muted);font-weight:500;">lifetime</small></div>
+            <div class="micro">Instant Save $170 &bull; Wildcard key for teams &amp; agencies</div>
+            <ul class="p-list">
+              <li>&#10003; Wildcard <code>OPC1.</code> key unlocking <strong>StylePeek Pro + Store Radar Pro + GEO Doctor Pro</strong></li>
+              <li>&#10003; Includes White-Label client report export in Store Radar &amp; GEO Doctor</li>
+              <li>&#10003; Priority engineering support: <code>a3152557994@gmail.com</code></li>
+            </ul>
+          </div>
+          <a class="btn-sec" href="https://www.creem.io/payment/prod_7PbchAp3KNiMot36xzTu37" target="_blank" rel="noopener">Unlock All-Access ($129 &bull; Instant Save $170) &rarr;</a>
+        </div>
+      </div>
+
+      <div class="claim-box">
+        <div style="font-size:13.5px;color:#cbd5e1;">
+          <strong>Already purchased on Creem?</strong> Paste your Creem Order ID (<code>ord_...</code>) or Checkout ID (<code>ch_...</code>) to retrieve your offline <code>OPC1.</code> key anytime:
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;flex:1;min-width:260px;">
+          <input id="manualOrderId" type="text" placeholder="e.g. ord_xxxx or ch_xxxx" />
+          <button type="button" class="btn-sec" style="padding:9px 14px;" onclick="claimByInput()">Retrieve Key</button>
+        </div>
+      </div>
+    </section>
+
     <footer class="foot">
-      <span>© 2026 Yang He · Zero-Telemetry Local Developer Tools</span>
+      <span>&copy; 2026 Yang He &bull; Zero-Telemetry Local Developer Tools</span>
       <div>
-        <a href="./vs-css-peeper.html">vs CSS Peeper</a> ·
-        <a href="./privacy.html">Privacy Policy</a> ·
-        <a href="https://a3152557994-ship-it.github.io/purescan/vs-yuka.html">PureScan (iOS)</a> ·
-        <a href="https://a3152557994-ship-it.github.io/waitcam/vs-dazzcam-dispo.html">WaitCam (iOS)</a>
+        <a href="./vs-css-peeper.html">vs CSS Peeper</a> &bull;
+        <a href="./privacy.html">Privacy Policy</a> &bull;
+        <a href="https://a3152557994-ship-it.github.io/store-radar-mcp/">Store Radar Pro</a> &bull;
+        <a href="https://a3152557994-ship-it.github.io/purescan/vs-yuka.html">PureScan (iOS)</a>
       </div>
     </footer>
+  </div>
+
+  <div id="exitModal" class="modal-bg" role="dialog" aria-modal="true" aria-labelledby="exitTitle">
+    <div class="modal-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+        <span class="pill" style="margin:0;background:rgba(245,158,11,0.2);color:#fbbf24;border-color:rgba(245,158,11,0.4);">Second-Chance 25% OFF Welcome Coupon</span>
+        <button type="button" onclick="closeExitModal()" style="background:transparent;color:var(--muted);border:0;font-size:18px;cursor:pointer;">&times;</button>
+      </div>
+      <h3 id="exitTitle" style="font-size:21px;margin-bottom:8px;">Take an extra 25% OFF Lifetime Pro</h3>
+      <p style="color:var(--muted);font-size:14px;margin-bottom:12px;">Use code <code>WELCOME25</code> at Creem checkout to grab StylePeek Pro Lifetime for <strong>~$7.49 once</strong> instead of $9.99. Non-resetting 24h offer expires in:</p>
+      <div style="background:rgba(245,158,11,0.12);border:1px solid rgba(245,158,11,0.4);border-radius:8px;padding:10px;text-align:center;color:#fbbf24;font-weight:700;margin-bottom:14px;">
+        Expires in <span id="spExitTimer">--:--:--</span> &bull; Code: <code>WELCOME25</code>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <a class="btn-main" href="https://www.creem.io/payment/prod_endoEZgiSIJtztuKG5ObL" onclick="navigator.clipboard?.writeText('WELCOME25')" target="_blank" rel="noopener">Copy WELCOME25 &amp; Checkout (~$7.49) &rarr;</a>
+        <button type="button" class="btn-sec" onclick="closeExitModal()" style="font-size:13px;">No thanks, keep browsing</button>
+      </div>
+    </div>
   </div>
 
   <script type="module">
@@ -118,6 +247,86 @@
       navigator.clipboard?.writeText(sample);
       document.getElementById("demoCopy").textContent = "Copied!";
     });
+  </script>
+  <script>
+    const LICENSE_API = "https://store-radar-mcp.a3152557994.workers.dev/checkout/license";
+    let spTimer = null;
+
+    function getExitExp() {
+      let exp = Number(localStorage.getItem("sp_exit_offer_exp") || 0);
+      if (!exp) {
+        exp = Date.now() + 24 * 3600 * 1000;
+        localStorage.setItem("sp_exit_offer_exp", String(exp));
+      }
+      return exp;
+    }
+    function tickExit() {
+      const rem = Math.max(0, Math.floor((getExitExp() - Date.now()) / 1000));
+      const h = String(Math.floor(rem / 3600)).padStart(2, "0");
+      const m = String(Math.floor((rem % 3600) / 60)).padStart(2, "0");
+      const s = String(rem % 60).padStart(2, "0");
+      document.getElementById("spExitTimer").textContent = rem > 0 ? `${h}:${m}:${s}` : "EXPIRED";
+    }
+    function openExitModal() {
+      tickExit();
+      if (!spTimer) spTimer = setInterval(tickExit, 1000);
+      document.getElementById("exitModal").classList.add("open");
+    }
+    function closeExitModal() {
+      document.getElementById("exitModal").classList.remove("open");
+    }
+    document.addEventListener("mouseleave", (e) => {
+      if (e.clientY <= 0 && !localStorage.getItem("sp_exit_shown")) {
+        localStorage.setItem("sp_exit_shown", "1");
+        openExitModal();
+      }
+    });
+
+    function copyClaimedKey() {
+      const k = document.getElementById("claimedKeyDisplay").textContent.trim();
+      if (k && k.startsWith("OPC1.")) navigator.clipboard?.writeText(k);
+    }
+
+    async function fetchLicenseByQuery(qs) {
+      const banner = document.getElementById("creemClaimBanner");
+      const codeEl = document.getElementById("claimedKeyDisplay");
+      banner.style.display = "block";
+      codeEl.textContent = "Verifying Creem order & minting OPC1. key...";
+      for (let i = 0; i < 5; i++) {
+        try {
+          const r = await fetch(LICENSE_API + "?" + qs);
+          if (r.ok) {
+            const d = await r.json();
+            if (d && d.license_key) {
+              codeEl.textContent = d.license_key;
+              localStorage.setItem("stylepeek_opc1_key", d.license_key);
+              return;
+            }
+          }
+        } catch {}
+        await new Promise((res) => setTimeout(res, 1500));
+      }
+      codeEl.textContent = "Order not found yet — refresh in 5s or email a3152557994@gmail.com";
+    }
+
+    function claimByInput() {
+      const v = (document.getElementById("manualOrderId").value || "").trim();
+      if (!v) return;
+      const qs = v.startsWith("ch_") ? "checkout_id=" + encodeURIComponent(v) : "order_id=" + encodeURIComponent(v);
+      fetchLicenseByQuery(qs);
+    }
+
+    (function autoClaim() {
+      const p = new URLSearchParams(window.location.search);
+      const ch = (p.get("checkout_id") || "").trim();
+      const ord = (p.get("order_id") || "").trim();
+      if (ch || ord) {
+        const qs = ch
+          ? "checkout_id=" + encodeURIComponent(ch) + (ord ? "&order_id=" + encodeURIComponent(ord) : "")
+          : "order_id=" + encodeURIComponent(ord);
+        fetchLicenseByQuery(qs);
+      }
+    })();
   </script>
 </body>
 </html>
